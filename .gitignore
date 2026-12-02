@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.env
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+
+data/*
+!data/README.md
+# per-customer outputs stay local; only aggregates are committed
+results/customer_*.csv

@@ -1,0 +1,91 @@
+{
+  "data": {
+    "rows": 541909,
+    "customers": 4338,
+    "first_date": "2010-12-01",
+    "last_date": "2011-12-09",
+    "unidentified_row_share": 0.2493,
+    "unidentified_mean_quantity": 2.0,
+    "identified_mean_quantity": 12.06,
+    "unidentified_mean_price": 8.08,
+    "identified_mean_price": 3.46,
+    "unidentified_top_stockcode": "DOT",
+    "unidentified_top_stockcode_count": 694,
+    "cancellation_lines": 8905,
+    "cancelled_invoices": 3654,
+    "purchase_lines": 397884
+  },
+  "cluster_features": [
+    "Recency",
+    "Frequency",
+    "Monetary",
+    "AvgOrderValue",
+    "UniqueProducts",
+    "ReturnValueRatio"
+  ],
+  "dropped_as_redundant": {
+    "TenureDays": [
+      "Frequency",
+      0.893
+    ]
+  },
+  "chosen_k": 2,
+  "stability_kmeans": {
+    "silhouette_mean": 0.3285095890504667,
+    "silhouette_std": 0.00012334440628802105,
+    "seed_ari_mean": 0.9937387517296674,
+    "seed_ari_std": 0.003604621919690175,
+    "bootstrap_ari_mean": 0.9584873307236524,
+    "bootstrap_ari_std": 0.021995224237761523
+  },
+  "methods": [
+    {
+      "method": "K-Means (k=2)",
+      "silhouette": 0.32864231175501296,
+      "davies_bouldin": 1.1687629032863038,
+      "dunn": 0.003134011108129486,
+      "clusters": 2,
+      "noise_share": 0.0
+    },
+    {
+      "method": "Agglomerative, Ward (k=2)",
+      "silhouette": 0.30044860710782717,
+      "davies_bouldin": 1.1450783998444218,
+      "dunn": 0.005297250512360858,
+      "clusters": 2,
+      "noise_share": 0.0
+    },
+    {
+      "method": "DBSCAN (eps=1.77, min_samples=12)",
+      "silhouette": NaN,
+      "davies_bouldin": NaN,
+      "dunn": NaN,
+      "clusters": 1,
+      "noise_share": 0.010834485938220378
+    }
+  ],
+  "segments": [
+    {
+      "segment": 1,
+      "name": "High value",
+      "customers": 1848,
+      "median_recency_days": 19.0,
+      "median_orders": 5.0,
+      "median_spend": 1923.955,
+      "median_order_value": 369.1760416666667,
+      "customer_share": 0.4260027662517289,
+      "revenue_share": 0.8826162831654845
+    },
+    {
+      "segment": 0,
+      "name": "Lapsed",
+      "customers": 2490,
+      "median_recency_days": 98.0,
+      "median_orders": 1.0,
+      "median_spend": 338.225,
+      "median_order_value": 222.575,
+      "customer_share": 0.573997233748271,
+      "revenue_share": 0.1173837168345156
+    }
+  ]
+}

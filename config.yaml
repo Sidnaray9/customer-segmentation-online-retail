@@ -1,0 +1,9 @@
+data_dir: data                      # the UCI file is downloaded here (git-ignored)
+# Candidate clustering features, in order of business priority. A feature is
+# dropped if its |Spearman rho| with a higher-priority kept feature exceeds the threshold.
+feature_priority: [Recency, Frequency, Monetary, AvgOrderValue, UniqueProducts, TenureDays, ReturnValueRatio]
+redundancy_threshold: 0.85
+k_min: 2
+k_max: 8
+seeds: 5
+bootstraps: 5

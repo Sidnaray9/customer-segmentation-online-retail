@@ -1,0 +1,4 @@
+method,silhouette,davies_bouldin,dunn,clusters,noise_share
+K-Means (k=2),0.3286,1.1688,0.0031,2,0.0
+"Agglomerative, Ward (k=2)",0.3004,1.1451,0.0053,2,0.0
+"DBSCAN (eps=1.77, min_samples=12)",,,,1,0.0108
